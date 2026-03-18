@@ -14,4 +14,4 @@ ip add
 
 df -h
 
-grep -I *error8 /var/log/syslog | tail -n 5
+grep -I *error* /var/log/syslog | tail -n 5
